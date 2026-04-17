@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.20.xsd">
+
+    <include file="/db/migrations/2023-11-15-01-create-section.xml"/>
+    <include file="/db/migrations/2023-11-15-02-create-topic.xml"/>
+    <include file="/db/migrations/2023-11-15-03-create-user.xml"/>
+    <include file="/db/migrations/2023-11-15-04-create-post.xml"/>
+    <include file="/db/migrations/2023-11-15-05-create-document.xml"/>
+    <include file="/db/migrations/2023-11-16-create-rule.xml"/>
+    <include file="/db/migrations/2023-11-17-01-rename-user-to-account.xml"/>
+    <include file="/db/migrations/2023-11-17-02-edit-post.xml"/>
+    <include file="/db/migrations/2023-11-17-03-modify-document.xml"/>
+    <include file="/db/migrations/2023-11-18-01-create-attachment.xml"/>
+    <include file="/db/migrations/2023-11-18-02-edit-update-delete-behaviour.xml"/>
+    <include file="/db/migrations/2023-11-19-insert-anon-user.xml"/>
+    <include file="/db/migrations/2023-11-25-drop-rule.xml"/>
+    <include file="/db/migrations/2023-11-24-create-role.xml"/>
+    <include file="/db/migrations/2023-11-24-add-password-column-to-account.xml"/>
+    <include file="/db/migrations/2023-11-24-create-account-role.xml"/>
+    <include file="/db/migrations/2023-11-27-create-action-rights.xml"/>
+    <include file="/db/migrations/2023-11-30-01-unique-subsections-constraint.xml"/>
+    <include file="/db/migrations/2023-12-01-02-add-anonymous-to-post.xml"/>
+    <include file="/db/migrations/2023-12-01-03-add-addition-fields-to-account.xml"/>
+    <include file="/db/migrations/2023-12-01-04-add-displayName-field-to-account.xml"/>
+    <include file="/db/migrations/2023-12-01-05-add-enabled-field.xml"/>
+    <include file="/db/migrations/2023-12-01-01-init-quartz.xml"/>
+    <include file="/db/migrations/2023-12-05-01-add-op-to-post.xml"/>
+    <include file="/db/migrations/2023-12-05-02-set-op-for-posts.xml"/>
+    <include file="/db/migrations/2023-12-08-01-create-rev-info.xml"/>
+    <include file="/db/migrations/2023-12-08-02-create-post-audit.xml"/>
+    <include file="/db/migrations/2023-12-08-03-add-updated_at-to-post.xml"/>
+    <include file="/db/migrations/2023-12-08-01-create-privileges.xml"/>
+    <include file="/db/migrations/2023-12-08-02-create-role-privileges.xml"/>
+    <include file="/db/migrations/2023-12-09-01-modify-create-action-rights-fk.xml"/>
+    <include file="/db/migrations/2023-12-09-02-delegate-id-generation-to-database.xml"/>
+    <include file="/db/migrations/2023-12-12-01-optimize-indexes.xml" />
+
+</databaseChangeLog>
